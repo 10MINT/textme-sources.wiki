@@ -13,8 +13,7 @@ Welcome to the textme-sources wiki!
   * `--header-color`: Text color of the date header
   * `--timestamp-color`: Text color of the timestamp in each chat bubble
   * `--link-color`: Color of links
-* Each time you update `dialog.css` or `dialog.js` you'll have to increase their corresponding global variables in your app
-* Change the appearance of the chat bubbles by changing `triangle-right` to one of my prepared layouts or create you own. 
+* Change the appearance of the chat bubbles by changing `triangle-right` to one of my prepared layouts or create your own. 
 My prepared chat bubbles are:
   * `triangle-isosceles`: A traditional comic speech bubble
   * `triangle-right`: A right-angled, modern speech bubble, used in most messengers
